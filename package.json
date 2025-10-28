@@ -1,0 +1,22 @@
+{
+  "name": "bootstrap-adaptive-layout",
+  "version": "1.0.0",
+  "description": "Адаптивні веб-сторінки з Bootstrap та Node.js/Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": [
+    "bootstrap",
+    "adaptive",
+    "layout",
+    "express",
+    "nodejs"
+  ],
+  "author": "Студент",
+  "license": "MIT"
+}

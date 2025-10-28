@@ -1,0 +1,122 @@
+/* Загальні стилі */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Стилі для Завдання 1 */
+.bg-primary { background-color: #007bff !important; }
+.bg-success { background-color: #28a745 !important; }
+.bg-info { background-color: #17a2b8 !important; }
+.bg-warning { background-color: #ffc107 !important; }
+.bg-light { background-color: #f8f9fa !important; }
+.bg-dark { background-color: #343a40 !important; }
+.bg-secondary { background-color: #6c757d !important; }
+
+.border { border: 1px solid #dee2e6 !important; }
+
+/* Стилі для Завдання 2 з медіа-запитами */
+.custom-navbar {
+    background-color: #2c3e50;
+    border-bottom: 2px solid #34495e;
+}
+
+.custom-sidebar {
+    background-color: #ecf0f1;
+}
+
+.custom-main {
+    background-color: #ffffff;
+}
+
+.custom-sidebar-right {
+    background-color: #ecf0f1;
+}
+
+.custom-footer {
+    background-color: #34495e;
+    color: white;
+}
+
+.custom-card {
+    transition: transform 0.2s;
+    border: 1px solid #bdc3c7 !important;
+}
+
+.custom-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Медіа-запити для різних розмірів екранів */
+
+/* Для екранів < 1200px */
+@media (max-width: 1199.98px) {
+    .custom-navbar {
+        background-color: #3498db;
+    }
+    
+    .custom-sidebar {
+        background-color: #d6eaf8;
+    }
+    
+    .custom-card {
+        background-color: #ebf5fb;
+    }
+}
+
+/* Для екранів ≥ 768px та < 1200px */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    .custom-main {
+        background-color: #f8f9fa;
+    }
+    
+    .custom-sidebar-right {
+        background-color: #d5dbdb;
+    }
+    
+    .custom-card h5 {
+        color: #2c3e50;
+        font-size: 1.1rem;
+    }
+}
+
+/* Для екранів < 767px */
+@media (max-width: 767.98px) {
+    .custom-navbar {
+        background-color: #e74c3c;
+    }
+    
+    .custom-sidebar {
+        background-color: #fadbd8;
+    }
+    
+    .custom-main {
+        background-color: #fdfffc;
+    }
+    
+    .custom-sidebar-right {
+        background-color: #fadbd8;
+    }
+    
+    .custom-card {
+        background-color: #fef9e7;
+        border-color: #f7dc6f !important;
+    }
+    
+    .custom-footer {
+        background-color: #c0392b;
+    }
+    
+    body {
+        font-size: 14px;
+    }
+}
+
+/* Додаткові стилі для кращого відображення */
+.vh-100 {
+    min-height: 100vh;
+}
+
+.border-secondary {
+    border-color: #6c757d !important;
+}
